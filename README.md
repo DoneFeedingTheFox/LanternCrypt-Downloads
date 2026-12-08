@@ -4,7 +4,7 @@ Lantern Crypt is a turn-based dungeon crawler. Choose a Warrior, Cleric, Rogue, 
 
 ## Play on Windows
 
-1. [Download LanternCrypt-Windows-x64.exe](https://github.com/DoneFeedingTheFox/LanternCrypt-Downloads/releases/download/windows-d13d796/LanternCrypt-Windows-x64.exe).
+1. [Download LanternCrypt-Windows-x64.exe](https://github.com/DoneFeedingTheFox/LanternCrypt-Downloads/releases/latest/download/LanternCrypt-Windows-x64.exe).
 2. Open your Downloads folder and double-click **LanternCrypt-Windows-x64.exe** to start the game.
 
 The game runs directly from the executable on 64-bit Windows. No installer, Godot setup, or GitHub account is needed.
